@@ -19,7 +19,7 @@ def failure_reason(run,now,stale_minutes):
 
 def triggered_run(payload):
     run=payload.get('workflow_run',{})
-    if run.get('head_branch')!='controller' or run.get('head_repository',{}).get('full_name')!=ledger.REPOSITORY or run.get('event') not in {'schedule','workflow_dispatch'}:
+    if run.get('head_branch')!='controller' or run.get('head_repository',{}).get('full_name')!=ledger.REPOSITORY or run.get('event') not in {'schedule','workflow_dispatch','push'}:
         raise ValueError('Unexpected watchdog trigger scope')
     return run
 

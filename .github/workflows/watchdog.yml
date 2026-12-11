@@ -1,7 +1,7 @@
 name: MyStyle Controller Watchdog
 on:
   workflow_run:
-    workflows: [MyStyle Controller]
+    workflows: [MyStyle Controller, MyStyle Five Minute Clock]
     types: [completed]
   schedule:
     - cron: '17,47 * * * *'
