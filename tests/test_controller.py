@@ -40,6 +40,8 @@ class ControllerRegressions(unittest.TestCase):
 
     def test_default_is_read_only(self):
         self.assertFalse(controller.can_publish(self.policy(),True,True))
+        self.assertFalse(controller.mode_allows_publication('checkpoint-recovery-probe'))
+        self.assertFalse(controller.mode_allows_publication('alert-probe'))
 
     def test_unapproved_source_tree_never_executes(self):
         with tempfile.TemporaryDirectory() as tmp,patch.object(controller.subprocess,'run'),patch.object(ledger,'command',return_value='bad-tree'):

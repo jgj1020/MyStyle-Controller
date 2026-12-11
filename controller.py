@@ -44,6 +44,10 @@ def can_publish(policy, secret_present, variable_enabled):
     return bool(policy.get('enabled') and policy.get('publish_enabled') and policy.get('owner_policy_confirmed') and secret_present and variable_enabled)
 
 
+def mode_allows_publication(mode):
+    return mode in {'auto','full'}
+
+
 def assert_public():
     for repo in (ledger.REPOSITORY,SOURCE):
         data=json.loads(gh('api','repos/'+repo))
@@ -129,6 +133,10 @@ def run(mode='auto'):
         import operations as ops
         from persistence import journal
         c.guard(source)
+        if mode=='checkpoint-recovery-probe' and (history/'checkpoint.json').exists():
+            # Only the disposable runner checkout loses its latest pointer. Remote
+            # history and immutable snapshots remain untouched and must recover it.
+            (history/'checkpoint.json').unlink()
         checkpoint_path,recovery=ledger.recover_checkpoint(history,ops.read_checkpoint)
         restored_from_git=checkpoint_path is not None
         if restored_from_git:
@@ -151,7 +159,7 @@ def run(mode='auto'):
         previous=json.loads((history/'status.json').read_text(encoding='utf-8')) if (history/'status.json').exists() else {}
         observed=result['status']!='no-change' or not previous.get('checkpoint_key') or previous.get('health')=='failed' or recovery=='recovered-immutable-git-checkpoint'
         publication={'status':'not-needed','verified':False}
-        if result['report_changed'] or previous.get('publication',{}).get('status')=='workflow-still-running':
+        if mode_allows_publication(mode) and (result['report_changed'] or previous.get('publication',{}).get('status')=='workflow-still-running'):
             publication=dispatch_and_observe(c.git(source,'rev-parse','HEAD').strip(),source,previous.get('publication'))
         # Do not record every unchanged poll as a Git commit.
         pub_changed=publication.get('status') not in {'not-needed',previous.get('publication',{}).get('status')}
@@ -182,6 +190,6 @@ def run(mode='auto'):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
-    parser.add_argument('--mode',choices=['auto','full','alert-probe'],default='auto')
+    parser.add_argument('--mode',choices=['auto','full','alert-probe','checkpoint-recovery-probe'],default='auto')
     args=parser.parse_args()
     raise SystemExit(run(args.mode))

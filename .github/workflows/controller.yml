@@ -17,7 +17,7 @@ on:
         default: ''
       mode:
         type: choice
-        options: [auto, full, alert-probe]
+        options: [auto, full, alert-probe, checkpoint-recovery-probe]
         default: auto
 permissions:
   contents: read
