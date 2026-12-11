@@ -2,7 +2,7 @@
 
 ```json
 {
-  "checkpoint_key": "c7a1c8ab86276b09f6b5e332e8b952a717da4b53a780e1ed8af0f76523a29ad3",
+  "checkpoint_key": "05f69a734b4a7f802f4d3748565b78a1c8673d73dfc2db5c7204a984dcb6bab9",
   "failure": null,
   "health": "healthy",
   "last_alert": {
@@ -13,14 +13,25 @@
     "watchdog_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/48724943258"
   },
   "last_alert_key": "48724897015:Controller run failed: 48724897015",
-  "last_event": "de16b258d7b6af0f8733aafea27c1357519fe5add6d313c7d1f72bc2d2603a09",
+  "last_event": "cce290b420a49defbd1bea7f50e53bfc8e5e1b75c72f38a3341f369cbc2477c8",
   "last_failure": "2026-12-11T06:00:33.367211+00:00",
-  "last_observation": "2026-12-11T10:01:06.582151+00:00",
+  "last_observation": "2026-12-11T10:09:06.428635+00:00",
   "last_result": {
-    "status": "no-change",
-    "mode": "poll-only",
+    "status": "scanned",
+    "mode": "full",
     "changed_refs": [],
-    "checked": [],
+    "checked": [
+      "main",
+      "박경은",
+      "박윤우",
+      "백수민",
+      "변지현",
+      "신선혜",
+      "안지민",
+      "이가흔",
+      "장경준선배",
+      "조예지"
+    ],
     "cached": [],
     "slots": [],
     "report_changed": false,
