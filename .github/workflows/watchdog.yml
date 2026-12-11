@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   watchdog:
-    if: github.repository == 'jgj1020/MyStyle-Controller' && github.ref == 'refs/heads/controller' && github.event.repository.visibility == 'public' && vars.MYSTYLE_CONTROLLER_ENABLED != 'false' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'failure' || github.event.workflow_run.conclusion == 'timed_out' || github.event.workflow_run.conclusion == 'cancelled')
+    if: github.repository == 'jgj1020/MyStyle-Controller' && github.ref == 'refs/heads/controller' && github.event.repository.private == false && vars.MYSTYLE_CONTROLLER_ENABLED != 'false' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'failure' || github.event.workflow_run.conclusion == 'timed_out' || github.event.workflow_run.conclusion == 'cancelled')
     runs-on: ubuntu-latest
     timeout-minutes: 3
     permissions:

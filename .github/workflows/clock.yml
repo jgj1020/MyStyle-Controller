@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   clock:
-    if: github.repository == 'jgj1020/MyStyle-Controller' && github.ref == 'refs/heads/controller' && github.event.repository.visibility == 'public' && vars.MYSTYLE_CONTROLLER_ENABLED != 'false'
+    if: github.repository == 'jgj1020/MyStyle-Controller' && github.ref == 'refs/heads/controller' && github.event.repository.private == false && vars.MYSTYLE_CONTROLLER_ENABLED != 'false'
     runs-on: ubuntu-latest
     timeout-minutes: 2
     permissions:
