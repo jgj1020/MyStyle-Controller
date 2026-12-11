@@ -5,14 +5,15 @@
   "checkpoint_key": "a5d320d7619fb7174b5502dfff6db165ac5d7bfacabd9fc80f321f382bf2936a",
   "failure": {
     "at": "2026-12-11T06:00:33.367211+00:00",
-    "run_url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/48724897015",
-    "trigger": "workflow_dispatch",
-    "status": "failed",
     "error_type": "RuntimeError",
-    "reason": "Explicit operator alert delivery probe; no original write"
+    "reason": "Explicit operator alert delivery probe; no original write",
+    "run_url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/48724897015",
+    "status": "failed",
+    "trigger": "workflow_dispatch"
   },
   "health": "failed",
-  "last_event": "415988bbd3db956516c1dfeb2abbb2a16c7e11692ee5bc12bf0e962f20279002",
+  "last_event": "9e8e3fb79afa54e8f9b69c1c2ca0a49080dd8bc17d33a5465c2d176a6d629b40",
+  "last_failure": "2026-12-11T06:00:33.367211+00:00",
   "last_observation": "2026-12-11T05:59:04.241218+00:00",
   "last_result": {
     "cached": [],
@@ -45,6 +46,13 @@
     "status": "blocked-owner-or-secret",
     "verified": false
   },
-  "last_failure": "2026-12-11T06:00:33.367211+00:00"
+  "last_alert_key": "48724897015:Controller run failed: 48724897015",
+  "last_alert": {
+    "at": "2026-12-11T06:00:46.384027+00:00",
+    "status": "watchdog-alert",
+    "reason": "Controller run failed: 48724897015",
+    "controller_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/48724897015",
+    "watchdog_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/48724943258"
+  }
 }
 ```
