@@ -119,7 +119,8 @@ def run(mode='auto'):
     history=ledger.open_ledger(work/'history')
     if (history/'status.json').exists():ledger.verify_chain(history)
     run_url=f'https://github.com/{ledger.REPOSITORY}/actions/runs/{os.environ.get("GITHUB_RUN_ID", "local")}'
-    event={'at':datetime.now(timezone.utc).isoformat(),'run_url':run_url,'trigger':os.environ.get('GITHUB_EVENT_NAME','local')}
+    event={'at':datetime.now(timezone.utc).isoformat(),'run_url':run_url,'trigger':os.environ.get('GITHUB_EVENT_NAME','local'),
+           'clock_run_id':os.environ.get('MYSTYLE_CLOCK_RUN_ID','')}
     try:
         if mode=='alert-probe':raise RuntimeError('Explicit operator alert delivery probe; no original write')
         source=prepare_source(work,policy)

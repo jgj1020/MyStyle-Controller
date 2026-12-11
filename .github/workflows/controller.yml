@@ -9,11 +9,12 @@ on:
       - 'watchdog.py'
       - 'control.json'
       - 'tests/**'
-  schedule:
-    - cron: '1-59/5 * * * *'
-    - cron: '0 0,9 * * *'
   workflow_dispatch:
     inputs:
+      clock_run_id:
+        description: 'Parent Clock run; scheduled provenance is verified through its API event'
+        type: string
+        default: ''
       mode:
         type: choice
         options: [auto, full, alert-probe]
@@ -70,5 +71,6 @@ jobs:
           MYSTYLE_ALERT_WEBHOOK: ${{ secrets.MYSTYLE_ALERT_WEBHOOK }}
           MYSTYLE_PUBLISH_ENABLED: ${{ vars.MYSTYLE_PUBLISH_ENABLED }}
           CONTROLLER_MODE: ${{ inputs.mode || 'auto' }}
+          MYSTYLE_CLOCK_RUN_ID: ${{ inputs.clock_run_id }}
           PYTHONIOENCODING: utf-8
         run: python3 controller.py --mode "$CONTROLLER_MODE"

@@ -1,0 +1,46 @@
+name: MyStyle Five Minute Clock
+on:
+  push:
+    branches: [controller]
+    paths: ['.github/workflows/clock.yml']
+  schedule:
+    - cron: '1-59/5 * * * *'
+    - cron: '0 0,9 * * *'
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: mystyle-clock
+  cancel-in-progress: false
+jobs:
+  clock:
+    if: github.repository == 'jgj1020/MyStyle-Controller' && github.ref == 'refs/heads/controller' && github.event.repository.visibility == 'public' && vars.MYSTYLE_CONTROLLER_ENABLED != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - name: Check public scope and live stop policy, then dispatch the fixed worker
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CLOCK_MODE: ${{ github.event.schedule == '0 0,9 * * *' && 'full' || 'auto' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64,json,os,subprocess
+          repo='jgj1020/MyStyle-Controller'
+          def gh(*args):
+              return subprocess.run(['gh',*args],capture_output=True,encoding='utf-8',check=True).stdout
+          metadata=json.loads(gh('api','repos/'+repo))
+          if metadata['visibility']!='public':raise SystemExit('Public standard runner only')
+          contents=json.loads(gh('api','repos/'+repo+'/contents/control.json?ref=controller'))
+          policy=json.loads(base64.b64decode(contents['content']))
+          if policy.get('enabled') is not True:
+              print('Clock paused; worker not dispatched')
+              raise SystemExit(0)
+          receipt=gh('workflow','run','controller.yml','--repo',repo,'--ref','controller','-f','mode='+os.environ['CLOCK_MODE'],'-f','clock_run_id='+os.environ['GITHUB_RUN_ID'])
+          print(receipt)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+              f.write('Clock dispatch receipt: '+receipt+'\n')
+          PY
