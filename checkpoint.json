@@ -44,20 +44,36 @@
         "report_changed": false,
         "slots": [],
         "status": "scanned"
+      },
+      {
+        "at": "2026-12-11T18:55:32+09:00",
+        "attempts": 1,
+        "mode": "full",
+        "report_changed": false,
+        "slots": [
+          "2026-12-11T18"
+        ],
+        "status": "scanned"
       }
     ],
     "branch": "장경준선배",
     "last_error": null,
-    "last_poll_at": "2026-12-11T15:06:31.358578+09:00",
+    "last_poll_at": "2026-12-11T18:55:29.551214+09:00",
     "repository": "parksunsu0113/MyStyle",
     "schedule": {
       "initialized_at": "2026-12-11T09:00:00+09:00",
-      "last_success_slot": "2026-12-11T09",
+      "last_success_slot": "2026-12-11T18",
       "slots": {
         "2026-12-11T09": {
           "attempts": 1,
           "coverage": "current remote snapshot, not historical execution",
           "observed_at": "2026-12-11T14:59:17+09:00",
+          "status": "done"
+        },
+        "2026-12-11T18": {
+          "attempts": 1,
+          "coverage": "current remote snapshot, not historical execution",
+          "observed_at": "2026-12-11T18:55:32+09:00",
           "status": "done"
         }
       }
@@ -69,7 +85,7 @@
       "branches": {
         "main": {
           "changed_files": [],
-          "checked_at": "2026-12-11T15:04:06+09:00",
+          "checked_at": "2026-12-11T18:55:29+09:00",
           "checks": {
             "advisory_versions": 0,
             "bun_lockfiles": 0,
@@ -120,7 +136,7 @@
         },
         "박경은": {
           "changed_files": [],
-          "checked_at": "2026-12-11T15:04:06+09:00",
+          "checked_at": "2026-12-11T18:55:29+09:00",
           "checks": {
             "advisory_versions": 0,
             "bun_lockfiles": 0,
@@ -171,7 +187,7 @@
         },
         "박윤우": {
           "changed_files": [],
-          "checked_at": "2026-12-11T15:04:06+09:00",
+          "checked_at": "2026-12-11T18:55:29+09:00",
           "checks": {
             "advisory_versions": 0,
             "bun_lockfiles": 0,
@@ -222,7 +238,7 @@
         },
         "백수민": {
           "changed_files": [],
-          "checked_at": "2026-12-11T15:04:06+09:00",
+          "checked_at": "2026-12-11T18:55:29+09:00",
           "checks": {
             "advisory_versions": 294,
             "bun_lockfiles": 1,
@@ -355,37 +371,37 @@
           },
           "file_results": {
             "bun.lock": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "a016e2552b748878ece33a78d2614388f4dc125c",
               "references": []
             },
             "index.html": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "9cd45ed4e9e6c84f8d6febc609ae79807caf896a",
               "references": []
             },
             "metadata.json": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "cac4c7a3b8a99b0d16e61921c48ceb0d7310b8a6",
               "references": []
             },
             "package-lock.json": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "245bf4e8fe8bc85a4f301517125b4e24ff4139b2",
               "references": []
             },
             "package.json": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "710e0d551669759b4f0e94726af8baf277b1805c",
               "references": []
             },
             "server.ts": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "3e258fa7c73bc97ad0781580b5d1d3581059252a",
               "references": [
@@ -413,7 +429,7 @@
               ]
             },
             "src/App.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "f992f73d888b5cce05d354b18251be921e88089b",
               "references": [
@@ -477,7 +493,7 @@
               ]
             },
             "src/components/KakaoPlaceMap.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "e14fd059cabe62c4e549a1c1c122b23b8ec30604",
               "references": [
@@ -522,13 +538,13 @@
               ]
             },
             "src/index.css": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "040a6f1814d1886340908e174bc8028001bdc2a0",
               "references": []
             },
             "src/lib/coordiDbBridge.ts": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "f7b10dc954fe0d949c9b74083f73fdd5a1d5c37c",
               "references": [
@@ -554,7 +570,7 @@
               ]
             },
             "src/main.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "c1d9f920661cb84283eeabccd6ac72fe4233460c",
               "references": [
@@ -599,31 +615,31 @@
               ]
             },
             "src/types/coordinate.ts": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "a19e3f71d0589934c6608c4fd7dbff3f2fafa25d",
               "references": []
             },
             "src/types/kakao.d.ts": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "9a2ee1b6b540d72b903693094c35386daa8cf56a",
               "references": []
             },
             "src/vite-env.d.ts": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "25e73814c6dd958603503abe3d5fc359b1c6eb8f",
               "references": []
             },
             "tsconfig.json": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "fca23493e5d16909e0185dde78d031c7edc0180f",
               "references": []
             },
             "vite.config.ts": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "13ef0d4e2e60facfe493174bc1245c4b09a7da8d",
               "references": []
@@ -645,7 +661,7 @@
         },
         "변지현": {
           "changed_files": [],
-          "checked_at": "2026-12-11T15:04:06+09:00",
+          "checked_at": "2026-12-11T18:55:29+09:00",
           "checks": {
             "advisory_versions": 0,
             "bun_lockfiles": 0,
@@ -696,7 +712,7 @@
         },
         "신선혜": {
           "changed_files": [],
-          "checked_at": "2026-12-11T15:04:06+09:00",
+          "checked_at": "2026-12-11T18:55:29+09:00",
           "checks": {
             "advisory_versions": 70,
             "bun_lockfiles": 0,
@@ -840,37 +856,37 @@
           },
           "file_results": {
             "body-info-form/.oxlintrc.json": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "1255078235d0ce4e80ac34866d5ce2af89aa6220",
               "references": []
             },
             "body-info-form/index.html": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "7dc573a083b0cc0c32546834abbf71789fdd6619",
               "references": []
             },
             "body-info-form/package-lock.json": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "cb6185fb85aa9f2a846a48756ead301b8d2c6bbd",
               "references": []
             },
             "body-info-form/package.json": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "81a8a9b60bc22603f3929d636dfa3930e75424a4",
               "references": []
             },
             "body-info-form/src/App.css": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "9eacc0ce0e9c82d1d8d24985a81f4bd22e37203a",
               "references": []
             },
             "body-info-form/src/App.jsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "23518355c65f76ee11a9053236edf1db04f13eb0",
               "references": [
@@ -934,13 +950,13 @@
               ]
             },
             "body-info-form/src/components/BodyFigure.css": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "c9c806d893fa6480e25acca482c31f8398b61e01",
               "references": []
             },
             "body-info-form/src/components/BodyFigure.jsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "92a2b487944364dbcbe6fa18e53a06368de5dddd",
               "references": [
@@ -985,13 +1001,13 @@
               ]
             },
             "body-info-form/src/components/BodyInfoForm.css": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "9677d4b41a00f2cd1f673272b51fa3558b0f4a49",
               "references": []
             },
             "body-info-form/src/components/BodyInfoForm.jsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "582e0c5c607a6c884240695d6b47d7ad4c2e1255",
               "references": [
@@ -1055,19 +1071,19 @@
               ]
             },
             "body-info-form/src/constants/body.js": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "eb4a66e50c883aca03acfb965bf744ffb1de5278",
               "references": []
             },
             "body-info-form/src/index.css": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "a5d3b13f920e9e2ea733892cacc1961d3507643d",
               "references": []
             },
             "body-info-form/src/main.jsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "f51051d46493bbd0717621dc3437485129d6317d",
               "references": [
@@ -1113,7 +1129,7 @@
               ]
             },
             "body-info-form/src/utils/bodySize.js": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "c328dd48c76af103dc57e58da9c585e7fae46725",
               "references": [
@@ -1139,7 +1155,7 @@
               ]
             },
             "body-info-form/vite.config.js": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "9982072c14949379a05b48f656856691a6f0ab86",
               "references": []
@@ -1161,7 +1177,7 @@
         },
         "안지민": {
           "changed_files": [],
-          "checked_at": "2026-12-11T15:04:06+09:00",
+          "checked_at": "2026-12-11T18:55:29+09:00",
           "checks": {
             "advisory_versions": 0,
             "bun_lockfiles": 0,
@@ -1212,7 +1228,7 @@
         },
         "이가흔": {
           "changed_files": [],
-          "checked_at": "2026-12-11T15:04:06+09:00",
+          "checked_at": "2026-12-11T18:55:29+09:00",
           "checks": {
             "advisory_versions": 350,
             "bun_lockfiles": 1,
@@ -1402,19 +1418,19 @@
           },
           "file_results": {
             "bun.lock": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "1173591981b9230772e0fb21a141cd775a8964d7",
               "references": []
             },
             "metadata.json": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "5170676d84c256ea63baf29f4206cf5194adf42a",
               "references": []
             },
             "next-env.d.ts": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "ac48aef8eb9675336a996ba600f37607120d8efc",
               "references": [
@@ -1459,31 +1475,31 @@
               ]
             },
             "next.config.mjs": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "c0c3a8b6428d157d6b2fbc7c06235e5db5d8143e",
               "references": []
             },
             "package.json": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "a2c52fa92d62443e340883e2b02313010faacda9",
               "references": []
             },
             "postcss.config.mjs": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "5b32800cbd7ab5eb6c7c31586b5bbcd800befeb0",
               "references": []
             },
             "scripts/dev.mjs": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "a6a099b410d82e4f121d7234e4b9ce6ad9b065bd",
               "references": []
             },
             "src/App.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "140dd5f17e7ee3027ce89eaadd7a68a949125961",
               "references": [
@@ -1661,7 +1677,7 @@
               ]
             },
             "src/app/auth/page.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "1b15220d014b4efe391268cced900b325a2d1072",
               "references": [
@@ -1706,7 +1722,7 @@
               ]
             },
             "src/app/coordi/page.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "18a40e3847a7a2d2560aa9edc0b9d676fa90cf53",
               "references": [
@@ -1751,13 +1767,13 @@
               ]
             },
             "src/app/globals.css": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "4a6a825d547f774604137c560ec8ff6ee25c7e2b",
               "references": []
             },
             "src/app/history/page.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "ab8298628b8c2e350308338a11f412d3baf08ba8",
               "references": [
@@ -1802,7 +1818,7 @@
               ]
             },
             "src/app/layout.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "e55023ff6ed37b2c3177acb9cb2bc973c0669a70",
               "references": [
@@ -1847,7 +1863,7 @@
               ]
             },
             "src/app/page.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "fb39aff1f7d8837ce615acce3c64c4358dd8f18d",
               "references": [
@@ -1892,7 +1908,7 @@
               ]
             },
             "src/app/preference/page.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "f38285d8e40ca524a62f25c3e01e7894fda12d3f",
               "references": [
@@ -1937,7 +1953,7 @@
               ]
             },
             "src/app/profile/page.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "635388092fb473bf645e1b1069931bdf2e460b0d",
               "references": [
@@ -1982,7 +1998,7 @@
               ]
             },
             "src/app/wardrobe/page.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "2a875db258b0000d45ebfae29774b27e2cd693f0",
               "references": [
@@ -2027,13 +2043,13 @@
               ]
             },
             "src/components/CardIllustrations.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "3af58c0f1955076c6b1f2745f0ed53c37cffcc3b",
               "references": []
             },
             "src/components/Navbar.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "3f8521f28813b43a6c10bf1bfb5c54d85db6ed2f",
               "references": [
@@ -2078,7 +2094,7 @@
               ]
             },
             "src/components/NextAppShell.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "a92dd5293456d5b4251f1da6ab9fd10f105a5457",
               "references": [
@@ -2256,13 +2272,13 @@
               ]
             },
             "src/types/routes.ts": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "d72fb3372dc122be33bfcc2f51506c9b856d771e",
               "references": []
             },
             "src/views/AuthPage.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "ea3f308efe51a0774da544560017855f6554b228",
               "references": [
@@ -2288,7 +2304,7 @@
               ]
             },
             "src/views/CoordiHistoryPage.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "a2a4ccfe88f587483c861ec900c8b82a4e7a09c5",
               "references": [
@@ -2314,7 +2330,7 @@
               ]
             },
             "src/views/CoordiPage.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "1c3696ecee6568c0571d8f15eb71fbbb05266261",
               "references": [
@@ -2340,7 +2356,7 @@
               ]
             },
             "src/views/HomePage.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "ef1264a09bcca3110ce1da8ead0ebdc87a8b98c4",
               "references": [
@@ -2385,7 +2401,7 @@
               ]
             },
             "src/views/PreferencePage.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "06d60fccc426f585acd277511253138919578bfd",
               "references": [
@@ -2411,7 +2427,7 @@
               ]
             },
             "src/views/ProfilePage.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "26cbafbb3f691039b8882f6519f9fd9f034041be",
               "references": [
@@ -2437,7 +2453,7 @@
               ]
             },
             "src/views/WardrobePage.tsx": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "b7b0765405d8a2c1e1fcdb76b0524ed200c58974",
               "references": [
@@ -2463,7 +2479,7 @@
               ]
             },
             "tsconfig.json": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "52c70017b4c7cce73bcce7ff86d373c75849371b",
               "references": []
@@ -2486,63 +2502,28 @@
           ]
         },
         "장경준선배": {
-          "changed_files": [
-            ".github/workflows/control-center.yml",
-            ".github/workflows/controller-publish.yml",
-            "README.md",
-            "assets/dashboard/history-dark.svg",
-            "assets/dashboard/history-light.svg",
-            "assets/dashboard/runs-dark.svg",
-            "assets/dashboard/runs-light.svg",
-            "docs/AI_COMPACT.md",
-            "docs/BRANCH_REPORT.md",
-            "docs/CONTROLLER_REPORT.md",
-            "docs/ERROR_LOG.md",
-            "docs/TEST_REPORT.md",
-            "docs/TODO.md",
-            "docs/WORKING_SUMMARY.md",
-            "docs/daily/2026-12-11.md",
-            "docs/evidence/actions-48724684693.log",
-            "docs/evidence/controller-verification.json",
-            "docs/evidence/dashboard.json",
-            "docs/evidence/file-manifest.json",
-            "docs/evidence/history/states/1fbc459d37a67439cff9ed1ef462c7b1972511c7dc3b31df6e36ddda312a7fda.json",
-            "docs/evidence/history/states/6a503033fafca8b5887f29fe3e4a392c654671e7ba19eb2595f90287cd4b5ccc.json",
-            "docs/evidence/history/states/714dad9b5154f8973d16b52b2c780af644308a3acff9ad3c23b51c61889ddd56.json",
-            "docs/evidence/history/states/a07420199bf01396578cdcc99d8644c5c014cd92e68fde9528dc8cb241ddd1a9.json",
-            "docs/evidence/history/states/cfba1146bb5ff7dec55d96c6dd4ed604aa990111f31f13b47676c3a655bb48e9.json",
-            "docs/evidence/pre-push.json",
-            "docs/evidence/state.json"
-          ],
-          "checked_at": "2026-12-11T15:06:31+09:00",
+          "changed_files": [],
+          "checked_at": "2026-12-11T18:55:29+09:00",
           "checks": {
             "advisory_versions": 2,
             "bun_lockfiles": 0,
-            "conflict_markers": 0,
+            "conflict_markers": 24,
             "declared_node_modules_imports": 0,
             "dependency_manifests": 1,
             "dependency_policy": 1,
             "duplicate_files": 0,
             "generated_type_imports": 0,
-            "js_ts_syntax": 0,
-            "json_syntax": 2,
+            "js_ts_syntax": 1,
+            "json_syntax": 4,
             "lock_parser_failures": 0,
-            "python_syntax": 0,
+            "python_syntax": 20,
             "relative_imports": 0,
-            "security_patterns": 0
+            "security_patterns": 24
           },
           "code_files": 24,
           "commit": "fix: route controller publication through registered reusable workflow",
           "coverage": {
             "analyzed_files": [
-              "scripts/tooling/package-lock.json",
-              "scripts/tooling/package.json"
-            ],
-            "bytes_read": 943,
-            "deleted_files": [],
-            "generated_excluded": 159,
-            "renamed_files": {},
-            "reused_files": [
               "scripts/advisories.json",
               "scripts/analysis_v2.py",
               "scripts/checkpoint_io.py",
@@ -2563,6 +2544,8 @@
               "scripts/run-scheduled.ps1",
               "scripts/schedule_v2.py",
               "scripts/scheduled_run.py",
+              "scripts/tooling/package-lock.json",
+              "scripts/tooling/package.json",
               "scripts/v2_engine.py",
               "tests/test_control.py",
               "tests/test_controller_operations.py",
@@ -2570,7 +2553,12 @@
               "tests/test_team_inspection.py",
               "tests/test_v2.py"
             ],
-            "strategy": "incremental"
+            "bytes_read": 223104,
+            "deleted_files": [],
+            "generated_excluded": 159,
+            "renamed_files": {},
+            "reused_files": [],
+            "strategy": "full"
           },
           "file_blobs": {
             ".control-hooks/pre-push": {
@@ -3456,169 +3444,169 @@
           },
           "file_results": {
             "scripts/advisories.json": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "9d7768f7e22c4fb6a5bcec0d0f389b218b86b57b",
               "references": []
             },
             "scripts/analysis_v2.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "b1727080cd44d03c5a4f45bdf7eae64b45bfd38e",
               "references": []
             },
             "scripts/checkpoint_io.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "6615c9d73601c02084ed10b80707fae620c0e114",
               "references": []
             },
             "scripts/ci_failure.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "7680ec2cb75203fea70947d20cfe1fcf7617abfc",
               "references": []
             },
             "scripts/config.json": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "837a4b9407e9d5e844bd220ca63d4717241692a2",
               "references": []
             },
             "scripts/conflicts.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "a37c61a192ce68929d461b04dcc0101d79c1fa74",
               "references": []
             },
             "scripts/control.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "a60a433d93314cfa41150bad8ec9820180d832b3",
               "references": []
             },
             "scripts/controller_policy.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "a7f100c7fdaf54dac8888949d7baaaab799a1e25",
               "references": []
             },
             "scripts/controller_publish.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "062b4de4880aaa7c35b8572da3312697a5f548af",
               "references": []
             },
             "scripts/dashboard.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "1989c34de2c107753cee4d69338f27ce0534c222",
               "references": []
             },
             "scripts/freshness.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "94dae623fff5cd763d1f6def164a324a55df7727",
               "references": []
             },
             "scripts/install-local-guards.ps1": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "4c0ec6151d37131fdefa5cba007f8ce980095392",
               "references": []
             },
             "scripts/js_syntax.cjs": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "86f8a3e9c6e2d853e8bcf2a9066db4f0107139de",
               "references": []
             },
             "scripts/operations.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "c04b4c521fbfa7c07d1bacc69452e5f2f846deeb",
               "references": []
             },
             "scripts/persistence.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "25db86a04143215c571345c26931508325a766db",
               "references": []
             },
             "scripts/publisher.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "7662779b37552d0e757459d7d4c32b33257485a7",
               "references": []
             },
             "scripts/refresh-now.ps1": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "cf133c2560a2051feb5a6151adfe0a8647ac8d4a",
               "references": []
             },
             "scripts/run-scheduled.ps1": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "f21d9f24c9f2135c1aaba209b1bd385b0d37acc2",
               "references": []
             },
             "scripts/schedule_v2.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "495705698d5b6e0aae70f31cdcc0614eea62d39a",
               "references": []
             },
             "scripts/scheduled_run.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "791a5bc70f69c39df709ccec4c40fe2c1c569eea",
               "references": []
             },
             "scripts/tooling/package-lock.json": {
-              "checked_at": "2026-12-11T15:06:31+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "00ac9ed477045957e4f450e5f251cd1abef5b462",
               "references": []
             },
             "scripts/tooling/package.json": {
-              "checked_at": "2026-12-11T15:06:31+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "2700fd7d17b229937b0bd5a17178bfb450e701e8",
               "references": []
             },
             "scripts/v2_engine.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "c1f0119332fd1eee0832205398e1496b365cad6a",
               "references": []
             },
             "tests/test_control.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "6509ec478672a5ab9ca6375c4753a5dc1c913df7",
               "references": []
             },
             "tests/test_controller_operations.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "aada9ffb8553a516d488b4e764ab7b1cac8f3e6a",
               "references": []
             },
             "tests/test_operations.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "903483b299052e91d85140b9a5c21db93682a96d",
               "references": []
             },
             "tests/test_team_inspection.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "8f653b580f07dfaf4761f0f7146f9dfda4aa0837",
               "references": []
             },
             "tests/test_v2.py": {
-              "checked_at": "2026-12-11T15:04:06+09:00",
+              "checked_at": "2026-12-11T18:55:29+09:00",
               "findings": [],
               "oid": "1b00eae9064cc55a95c6185253d0720be2d4f58f",
               "references": []
@@ -3628,7 +3616,7 @@
           "possible_conflicts": [
             "README.md"
           ],
-          "previous_sha": "d88d85e28d1aa73211eaddb025d82e71fabbe40e",
+          "previous_sha": "005c44b3ba72f624da0265c5641a1bdf6930bc2a",
           "sha": "005c44b3ba72f624da0265c5641a1bdf6930bc2a",
           "signature": "c1fe39c25bb18036c0113d0989ef0e1def83119a1ec7ff2fa7d3ae9e759caf7e",
           "skipped": [],
@@ -3642,7 +3630,7 @@
         },
         "조예지": {
           "changed_files": [],
-          "checked_at": "2026-12-11T15:04:06+09:00",
+          "checked_at": "2026-12-11T18:55:29+09:00",
           "checks": {
             "advisory_versions": 0,
             "bun_lockfiles": 0,
@@ -3698,7 +3686,7 @@
             "박경은",
             "박윤우"
           ],
-          "checked_at": "2026-12-11T15:04:14+09:00",
+          "checked_at": "2026-12-11T18:55:31+09:00",
           "method": "identical-commit",
           "paths": [],
           "shas": [
@@ -3713,7 +3701,7 @@
             "박경은",
             "백수민"
           ],
-          "checked_at": "2026-12-11T15:04:14+09:00",
+          "checked_at": "2026-12-11T18:55:31+09:00",
           "different_content_paths": [
             "README.md"
           ],
@@ -3734,7 +3722,7 @@
             "박경은",
             "변지현"
           ],
-          "checked_at": "2026-12-11T15:04:14+09:00",
+          "checked_at": "2026-12-11T18:55:31+09:00",
           "method": "identical-commit",
           "paths": [],
           "shas": [
@@ -3749,7 +3737,7 @@
             "박경은",
             "신선혜"
           ],
-          "checked_at": "2026-12-11T15:04:14+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -3764,7 +3752,7 @@
             "박경은",
             "안지민"
           ],
-          "checked_at": "2026-12-11T15:04:14+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "identical-commit",
           "paths": [],
           "shas": [
@@ -3779,7 +3767,7 @@
             "박경은",
             "이가흔"
           ],
-          "checked_at": "2026-12-11T15:04:14+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -3795,7 +3783,7 @@
             "박경은",
             "장경준선배"
           ],
-          "checked_at": "2026-12-11T15:06:31+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -3810,7 +3798,7 @@
             "박경은",
             "조예지"
           ],
-          "checked_at": "2026-12-11T15:04:14+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "identical-commit",
           "paths": [],
           "shas": [
@@ -3825,7 +3813,7 @@
             "박윤우",
             "백수민"
           ],
-          "checked_at": "2026-12-11T15:04:15+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "different_content_paths": [
             "README.md"
           ],
@@ -3846,7 +3834,7 @@
             "박윤우",
             "변지현"
           ],
-          "checked_at": "2026-12-11T15:04:15+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "identical-commit",
           "paths": [],
           "shas": [
@@ -3861,7 +3849,7 @@
             "박윤우",
             "신선혜"
           ],
-          "checked_at": "2026-12-11T15:04:15+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -3876,7 +3864,7 @@
             "박윤우",
             "안지민"
           ],
-          "checked_at": "2026-12-11T15:04:15+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "identical-commit",
           "paths": [],
           "shas": [
@@ -3891,7 +3879,7 @@
             "박윤우",
             "이가흔"
           ],
-          "checked_at": "2026-12-11T15:04:15+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -3907,7 +3895,7 @@
             "박윤우",
             "장경준선배"
           ],
-          "checked_at": "2026-12-11T15:06:31+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -3922,7 +3910,7 @@
             "박윤우",
             "조예지"
           ],
-          "checked_at": "2026-12-11T15:04:15+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "identical-commit",
           "paths": [],
           "shas": [
@@ -3937,7 +3925,7 @@
             "백수민",
             "변지현"
           ],
-          "checked_at": "2026-12-11T15:04:15+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "different_content_paths": [
             "README.md"
           ],
@@ -3959,7 +3947,7 @@
             "백수민",
             "신선혜"
           ],
-          "checked_at": "2026-12-11T15:04:15+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "different_content_paths": [
             "README.md"
           ],
@@ -3981,7 +3969,7 @@
             "백수민",
             "안지민"
           ],
-          "checked_at": "2026-12-11T15:04:16+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "different_content_paths": [
             "README.md"
           ],
@@ -4003,7 +3991,7 @@
             "백수민",
             "이가흔"
           ],
-          "checked_at": "2026-12-11T15:04:16+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "different_content_paths": [
             "README.md",
             "bun.lock",
@@ -4035,7 +4023,7 @@
             "백수민",
             "장경준선배"
           ],
-          "checked_at": "2026-12-11T15:06:31+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "different_content_paths": [
             ".gitignore",
             "README.md"
@@ -4059,7 +4047,7 @@
             "백수민",
             "조예지"
           ],
-          "checked_at": "2026-12-11T15:04:16+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "different_content_paths": [
             "README.md"
           ],
@@ -4081,7 +4069,7 @@
             "변지현",
             "신선혜"
           ],
-          "checked_at": "2026-12-11T15:04:16+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -4096,7 +4084,7 @@
             "변지현",
             "안지민"
           ],
-          "checked_at": "2026-12-11T15:04:16+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "identical-commit",
           "paths": [],
           "shas": [
@@ -4111,7 +4099,7 @@
             "변지현",
             "이가흔"
           ],
-          "checked_at": "2026-12-11T15:04:16+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -4127,7 +4115,7 @@
             "변지현",
             "장경준선배"
           ],
-          "checked_at": "2026-12-11T15:06:31+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -4142,7 +4130,7 @@
             "변지현",
             "조예지"
           ],
-          "checked_at": "2026-12-11T15:04:17+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "identical-commit",
           "paths": [],
           "shas": [
@@ -4157,7 +4145,7 @@
             "신선혜",
             "안지민"
           ],
-          "checked_at": "2026-12-11T15:04:17+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -4173,7 +4161,7 @@
             "신선혜",
             "이가흔"
           ],
-          "checked_at": "2026-12-11T15:04:17+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -4189,7 +4177,7 @@
             "신선혜",
             "장경준선배"
           ],
-          "checked_at": "2026-12-11T15:06:31+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -4205,7 +4193,7 @@
             "신선혜",
             "조예지"
           ],
-          "checked_at": "2026-12-11T15:04:17+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -4221,7 +4209,7 @@
             "안지민",
             "이가흔"
           ],
-          "checked_at": "2026-12-11T15:04:18+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -4237,7 +4225,7 @@
             "안지민",
             "장경준선배"
           ],
-          "checked_at": "2026-12-11T15:06:31+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -4252,7 +4240,7 @@
             "안지민",
             "조예지"
           ],
-          "checked_at": "2026-12-11T15:04:18+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "identical-commit",
           "paths": [],
           "shas": [
@@ -4267,7 +4255,7 @@
             "이가흔",
             "장경준선배"
           ],
-          "checked_at": "2026-12-11T15:06:32+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [
             "README.md"
@@ -4285,7 +4273,7 @@
             "이가흔",
             "조예지"
           ],
-          "checked_at": "2026-12-11T15:04:18+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -4301,7 +4289,7 @@
             "장경준선배",
             "조예지"
           ],
-          "checked_at": "2026-12-11T15:06:32+09:00",
+          "checked_at": "2026-12-11T18:55:32+09:00",
           "method": "isolated-git-merge-tree",
           "paths": [],
           "runtime_compatibility": "unverified",
@@ -4588,6 +4576,11 @@
           "actor": "script",
           "at": "2026-12-11T15:06:32+09:00",
           "message": "V2 원격 정적 검사 1개 / SHA 재사용 9개; 팀원 코드 실행 없음"
+        },
+        {
+          "actor": "script",
+          "at": "2026-12-11T18:55:32+09:00",
+          "message": "V2 원격 정적 검사 10개 / SHA 재사용 0개; 팀원 코드 실행 없음"
         }
       ],
       "findings": [
@@ -4907,7 +4900,7 @@
         "repository": "parksunsu0113/MyStyle",
         "scope": "current V2 + full inspection only"
       },
-      "inventory_at": "2026-12-11T15:06:31+09:00",
+      "inventory_at": "2026-12-11T18:55:29+09:00",
       "operations": {
         "mode": "full",
         "poll_interval_minutes": 5,
@@ -7391,6 +7384,212 @@
           "source": "real-remote",
           "started_at": "2026-12-11T15:06:31+09:00",
           "status": "success"
+        },
+        {
+          "cached": [],
+          "checked": [
+            "main",
+            "박경은",
+            "박윤우",
+            "백수민",
+            "변지현",
+            "신선혜",
+            "안지민",
+            "이가흔",
+            "장경준선배",
+            "조예지"
+          ],
+          "file_coverage": {
+            "main": {
+              "analyzed_files": [],
+              "bytes_read": 0,
+              "deleted_files": [],
+              "generated_excluded": 0,
+              "renamed_files": {},
+              "reused_files": [],
+              "strategy": "full"
+            },
+            "박경은": {
+              "analyzed_files": [],
+              "bytes_read": 0,
+              "deleted_files": [],
+              "generated_excluded": 0,
+              "renamed_files": {},
+              "reused_files": [],
+              "strategy": "full"
+            },
+            "박윤우": {
+              "analyzed_files": [],
+              "bytes_read": 0,
+              "deleted_files": [],
+              "generated_excluded": 0,
+              "renamed_files": {},
+              "reused_files": [],
+              "strategy": "full"
+            },
+            "백수민": {
+              "analyzed_files": [
+                "bun.lock",
+                "index.html",
+                "metadata.json",
+                "package-lock.json",
+                "package.json",
+                "server.ts",
+                "src/App.tsx",
+                "src/components/KakaoPlaceMap.tsx",
+                "src/index.css",
+                "src/lib/coordiDbBridge.ts",
+                "src/main.tsx",
+                "src/types/coordinate.ts",
+                "src/types/kakao.d.ts",
+                "src/vite-env.d.ts",
+                "tsconfig.json",
+                "vite.config.ts"
+              ],
+              "bytes_read": 302293,
+              "deleted_files": [],
+              "generated_excluded": 0,
+              "renamed_files": {},
+              "reused_files": [],
+              "strategy": "full"
+            },
+            "변지현": {
+              "analyzed_files": [],
+              "bytes_read": 0,
+              "deleted_files": [],
+              "generated_excluded": 0,
+              "renamed_files": {},
+              "reused_files": [],
+              "strategy": "full"
+            },
+            "신선혜": {
+              "analyzed_files": [
+                "body-info-form/.oxlintrc.json",
+                "body-info-form/index.html",
+                "body-info-form/package-lock.json",
+                "body-info-form/package.json",
+                "body-info-form/src/App.css",
+                "body-info-form/src/App.jsx",
+                "body-info-form/src/components/BodyFigure.css",
+                "body-info-form/src/components/BodyFigure.jsx",
+                "body-info-form/src/components/BodyInfoForm.css",
+                "body-info-form/src/components/BodyInfoForm.jsx",
+                "body-info-form/src/constants/body.js",
+                "body-info-form/src/index.css",
+                "body-info-form/src/main.jsx",
+                "body-info-form/src/utils/bodySize.js",
+                "body-info-form/vite.config.js"
+              ],
+              "bytes_read": 98544,
+              "deleted_files": [],
+              "generated_excluded": 0,
+              "renamed_files": {},
+              "reused_files": [],
+              "strategy": "full"
+            },
+            "안지민": {
+              "analyzed_files": [],
+              "bytes_read": 0,
+              "deleted_files": [],
+              "generated_excluded": 0,
+              "renamed_files": {},
+              "reused_files": [],
+              "strategy": "full"
+            },
+            "이가흔": {
+              "analyzed_files": [
+                "bun.lock",
+                "metadata.json",
+                "next-env.d.ts",
+                "next.config.mjs",
+                "package.json",
+                "postcss.config.mjs",
+                "scripts/dev.mjs",
+                "src/App.tsx",
+                "src/app/auth/page.tsx",
+                "src/app/coordi/page.tsx",
+                "src/app/globals.css",
+                "src/app/history/page.tsx",
+                "src/app/layout.tsx",
+                "src/app/page.tsx",
+                "src/app/preference/page.tsx",
+                "src/app/profile/page.tsx",
+                "src/app/wardrobe/page.tsx",
+                "src/components/CardIllustrations.tsx",
+                "src/components/Navbar.tsx",
+                "src/components/NextAppShell.tsx",
+                "src/types/routes.ts",
+                "src/views/AuthPage.tsx",
+                "src/views/CoordiHistoryPage.tsx",
+                "src/views/CoordiPage.tsx",
+                "src/views/HomePage.tsx",
+                "src/views/PreferencePage.tsx",
+                "src/views/ProfilePage.tsx",
+                "src/views/WardrobePage.tsx",
+                "tsconfig.json"
+              ],
+              "bytes_read": 145973,
+              "deleted_files": [],
+              "generated_excluded": 0,
+              "renamed_files": {},
+              "reused_files": [],
+              "strategy": "full"
+            },
+            "장경준선배": {
+              "analyzed_files": [
+                "scripts/advisories.json",
+                "scripts/analysis_v2.py",
+                "scripts/checkpoint_io.py",
+                "scripts/ci_failure.py",
+                "scripts/config.json",
+                "scripts/conflicts.py",
+                "scripts/control.py",
+                "scripts/controller_policy.py",
+                "scripts/controller_publish.py",
+                "scripts/dashboard.py",
+                "scripts/freshness.py",
+                "scripts/install-local-guards.ps1",
+                "scripts/js_syntax.cjs",
+                "scripts/operations.py",
+                "scripts/persistence.py",
+                "scripts/publisher.py",
+                "scripts/refresh-now.ps1",
+                "scripts/run-scheduled.ps1",
+                "scripts/schedule_v2.py",
+                "scripts/scheduled_run.py",
+                "scripts/tooling/package-lock.json",
+                "scripts/tooling/package.json",
+                "scripts/v2_engine.py",
+                "tests/test_control.py",
+                "tests/test_controller_operations.py",
+                "tests/test_operations.py",
+                "tests/test_team_inspection.py",
+                "tests/test_v2.py"
+              ],
+              "bytes_read": 223104,
+              "deleted_files": [],
+              "generated_excluded": 159,
+              "renamed_files": {},
+              "reused_files": [],
+              "strategy": "full"
+            },
+            "조예지": {
+              "analyzed_files": [],
+              "bytes_read": 0,
+              "deleted_files": [],
+              "generated_excluded": 0,
+              "renamed_files": {},
+              "reused_files": [],
+              "strategy": "full"
+            }
+          },
+          "finished_at": "2026-12-11T18:55:32+09:00",
+          "force_full_rescan": true,
+          "mode": "static-only-v2",
+          "persistent_cache_used": false,
+          "source": "real-remote",
+          "started_at": "2026-12-11T18:55:29+09:00",
+          "status": "success"
         }
       ],
       "schema": 2,
@@ -8137,5 +8336,5 @@
       }
     }
   },
-  "sha256": "8c1c187fede97bdcf2d211853d56d784206a1010a8bdad41ffc34c133f66ab0c"
+  "sha256": "209e77b712fe9f1577c46d2c9736886aad91e75b8f984130e5e095bb42987ec2"
 }
