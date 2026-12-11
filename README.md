@@ -1,11 +1,11 @@
 # MyStyle Controller
 
-공개 표준 Ubuntu runner에서 5분마다 `parksunsu0113/MyStyle`의 원격 SHA를 조회한다. 원본의 허용 branch는 **장경준선배**이며 main·팀원 branch는 Git 객체로만 읽는다. 팀원 코드·설치 스크립트는 실행하지 않는다.
+공개 표준 Ubuntu runner의 5분 간격 예약 설정으로 `parksunsu0113/MyStyle`의 원격 SHA를 조회한다. 원본의 허용 branch는 **장경준선배**이며 main·팀원 branch는 Git 객체로만 읽는다. 팀원 코드·설치 스크립트는 실행하지 않는다.
 
-현재 게시 gate는 **OFF**다. 원본 소유자 정책 확인과 `MYSTYLE_DISPATCH_TOKEN` Secret 연결 전에는 읽기 검사·영구 이력만 운영한다. 정책 조회 HTTP 403을 별도 인증으로 우회하지 않는다. 사용 중인 PC 로그인 토큰을 복사하지 않는다.
+현재 실제 예약 이벤트는 **미검증**이고 게시 gate는 **OFF**다. 원본 소유자 정책 확인과 `MYSTYLE_DISPATCH_TOKEN` Secret 연결 전에는 읽기 검사·영구 이력만 운영한다. 정책 조회 HTTP 403을 별도 인증으로 우회하지 않는다. 사용 중인 PC 로그인 토큰을 복사하지 않는다.
 
 - [`controller` branch](https://github.com/jgj1020/MyStyle-Controller/tree/controller): 검토된 clock·운영 코드. 별도 Clock workflow의 UTC `1-59/5 * * * *`와 `0 0,9 * * *`가 worker를 호출한다. GitHub 지연·누락 가능성이 있다.
-- [`history` branch](https://github.com/jgj1020/MyStyle-Controller/tree/history): hash chain의 불변 사건·checkpoint와 최신 health. artifact 만료에 의존하지 않는다. 아직 실제 run 전에는 branch가 없을 수 있다.
+- [`history` branch](https://github.com/jgj1020/MyStyle-Controller/tree/history): hash chain의 불변 사건·checkpoint와 최신 health. artifact 만료에 의존하지 않는다. 실제 cloud run이 만든 영구 Git 이력을 보존한다.
 - 변경된 branch는 기존 증분 엔진으로 검사한다. KST 09시·18시는 전체 정적 검사하며 지연된 슬롯은 다음 tick에서 현재 스냅샷으로 복구한다.
 - 원본 실행 코드는 scripts/tests/.github Git tree를 고정해 검토되지 않은 자동화 코드가 실행되는 것을 막는다.
 - 변경 없는 poll은 원본 문서·Controller 이력 커밋을 만들지 않는다. 실제 전체 검사·실패·회복·게시 결과는 Git 이력에 남긴다.
@@ -34,7 +34,7 @@ Secret 값은 채팅·로그·파일에 넣지 않는다. [Controller Actions Se
 
 GitHub Actions 실패 상태·error annotation은 항상 발생한다. 이메일/웹 수신은 [개인 Actions 알림 설정](https://github.com/settings/notifications)의 선택에 달려 있으므로 알림 수신을 자동 완료 처리하지 않는다. GitHub 자체 장애나 schedule 중단은 같은 플랫폼 내부 감시만으로 완전히 탐지할 수 없다.
 
-원본의 기존 98개는 그대로 유지되며 신규 7개를 포함한 105개가 통과했다. 원본 소유자는 `MYSTYLE_OWNER_POLICY_CONFIRMED=true` variable 설정이 필요하다. Controller는 등록된 control-center workflow의 controller_mode를 호출하고 원본의 artifact-free reusable job이 관리 문서만 게시한다. App 방식은 MYSTYLE_APP_ID·MYSTYLE_APP_PRIVATE_KEY Secrets로 실행마다 단기 Actions token을 생성한다. 현재 소유자·Secret 연결은 미확인이라 게시 OFF다.
+원본의 기존 98개는 그대로 유지되며 신규 7개를 포함한 105개가 원본 Actions에서 통과했다. Controller Actions도 17개를 통과했다. 원본 소유자는 `MYSTYLE_OWNER_POLICY_CONFIRMED=true` variable 설정이 필요하다. Controller는 등록된 control-center workflow의 controller_mode를 호출하고 원본의 artifact-free reusable job이 관리 문서만 게시한다. App 방식은 MYSTYLE_APP_ID·MYSTYLE_APP_PRIVATE_KEY Secrets로 실행마다 단기 Actions token을 생성한다. 현재 소유자·Secret 연결은 미확인이라 게시 OFF다.
 
 ## 운영 완료로 처리하지 않은 항목
 
