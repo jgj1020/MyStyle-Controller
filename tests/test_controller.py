@@ -29,6 +29,11 @@ class ControllerRegressions(unittest.TestCase):
         self.assertIs(controller.check_policy(policy),policy)
         for key,value in [('source_repository','someone/fork'),('source_branch','main'),('ledger_branch','main')]:
             with self.assertRaises(ValueError):controller.check_policy({**policy,key:value})
+        run={'event':'schedule','status':'completed','conclusion':'success','head_branch':'controller',
+             'path':'.github/workflows/clock.yml','head_repository':{'full_name':ledger.REPOSITORY}}
+        self.assertTrue(controller.scheduled_clock_provenance(run))
+        for change in ({'event':'push'},{'event':'workflow_dispatch'},{'head_branch':'other'},{'head_repository':{'full_name':'a/fork'}}):
+            self.assertFalse(controller.scheduled_clock_provenance({**run,**change}))
 
     def test_all_publication_gates_are_required(self):
         policy={**self.policy(),'enabled':True,'publish_enabled':True,'owner_policy_confirmed':True}

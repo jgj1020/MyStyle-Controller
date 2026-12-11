@@ -48,6 +48,12 @@ def mode_allows_publication(mode):
     return mode in {'auto','full'}
 
 
+def scheduled_clock_provenance(run):
+    return (run.get('event')=='schedule' and run.get('status')=='completed' and run.get('conclusion')=='success'
+            and run.get('head_branch')=='controller' and run.get('path')=='.github/workflows/clock.yml'
+            and run.get('head_repository',{}).get('full_name')==ledger.REPOSITORY)
+
+
 def assert_public():
     for repo in (ledger.REPOSITORY,SOURCE):
         data=json.loads(gh('api','repos/'+repo))
@@ -129,6 +135,14 @@ def run(mode='auto'):
     event={'at':datetime.now(timezone.utc).isoformat(),'run_url':run_url,'trigger':os.environ.get('GITHUB_EVENT_NAME','local'),
            'clock_run_id':os.environ.get('MYSTYLE_CLOCK_RUN_ID','')}
     try:
+        clock={}
+        clock_id=os.environ.get('MYSTYLE_CLOCK_RUN_ID','')
+        if clock_id:
+            if not clock_id.isdigit():raise ValueError('Invalid parent Clock run identifier')
+            clock_run=json.loads(gh('api',f'repos/{ledger.REPOSITORY}/actions/runs/{clock_id}'))
+            clock={'run_id':int(clock_id),'url':clock_run.get('html_url'),'event':clock_run.get('event'),
+                   'scheduled_verified':scheduled_clock_provenance(clock_run)}
+            event['clock_provenance']=clock
         if mode=='alert-probe':raise RuntimeError('Explicit operator alert delivery probe; no original write')
         source=prepare_source(work,policy)
         sys.path.insert(0,str(source/'scripts'))
@@ -161,6 +175,8 @@ def run(mode='auto'):
         checkpoint=json.loads((source/ops.CHECKPOINT).read_text(encoding='utf-8'))
         previous=json.loads((history/'status.json').read_text(encoding='utf-8')) if (history/'status.json').exists() else {}
         observed=result['status']!='no-change' or not previous.get('checkpoint_key') or previous.get('health')=='failed' or recovery=='recovered-immutable-git-checkpoint'
+        first_scheduled=clock.get('scheduled_verified') and not previous.get('scheduled_clock_verified')
+        observed=observed or first_scheduled
         publication={'status':'not-needed','verified':False}
         if mode_allows_publication(mode) and (result['report_changed'] or previous.get('publication',{}).get('status')=='workflow-still-running'):
             publication=dispatch_and_observe(c.git(source,'rev-parse','HEAD').strip(),source,previous.get('publication'))
@@ -168,7 +184,10 @@ def run(mode='auto'):
         pub_changed=publication.get('status') not in {'not-needed',previous.get('publication',{}).get('status')}
         if observed or pub_changed:
             event.update(status='observed',result=result,publication=publication,source_head=c.git(source,'rev-parse','HEAD').strip(),checkpoint_recovery=recovery)
-            ledger.append(history,event,checkpoint,{'health':'healthy','failure':None,'last_observation':event['at'],'last_result':result,'publication':publication,'mode':'read-only' if not publication.get('verified') else 'owner-approved-publication'})
+            ledger.append(history,event,checkpoint,{'health':'healthy','health_scope':'worker execution; clock and publication verification are separate',
+                           'scheduled_clock_verified':bool(previous.get('scheduled_clock_verified') or clock.get('scheduled_verified')),
+                           'scheduled_clock_proof':clock if first_scheduled else previous.get('scheduled_clock_proof'),
+                           'failure':None,'last_observation':event['at'],'last_result':result,'publication':publication,'mode':'read-only' if not publication.get('verified') else 'owner-approved-publication'})
             ledger.commit(history,'observe MyStyle '+result['mode'])
         print(json.dumps({'result':result,'publication':publication,'history_commit_created':bool(observed or pub_changed),
                           'checkpoint_restored_from_git':restored_from_git,'temporary_artifacts_used':False,'run_url':run_url},ensure_ascii=False,indent=2))
