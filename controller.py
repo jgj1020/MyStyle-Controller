@@ -80,7 +80,7 @@ def dispatch_and_observe(source_head,source=None,previous=None):
     if previous and previous.get('status')=='workflow-still-running' and previous.get('run_id'):
         run_id=str(previous['run_id'])
     else:
-        text=gh('workflow','run','controller-publish.yml','--repo',SOURCE,'--ref',BRANCH,'-f','expected_sha='+source_head,'-f','publish_results=true',dispatch=True)
+        text=gh('workflow','run','control-center.yml','--repo',SOURCE,'--ref',BRANCH,'-f','controller_mode=true','-f','expected_sha='+source_head,'-f','publish_results=true',dispatch=True)
         match=re.search(r'actions/runs/(\d+)',text)
         if not match:return {'status':'dispatch-requested-run-id-unavailable','verified':False}
         run_id=match[1]
@@ -90,7 +90,7 @@ def dispatch_and_observe(source_head,source=None,previous=None):
         if run['status']=='completed':
             if run['conclusion']!='success':raise RuntimeError('Original workflow failed: '+str(run_id))
             jobs=json.loads(gh('api',f'repos/{SOURCE}/actions/runs/{run_id}/jobs',dispatch=True))['jobs']
-            publish=next((j for j in jobs if j['name']=='publish'),{})
+            publish=next((j for j in jobs if j['name']=='publish' or j['name'].endswith('/ publish')), {})
             result={'status':'workflow-success' if publish.get('conclusion')=='success' else 'blocked-original-owner-variable',
                     'run_id':int(run_id),'run_url':run['html_url'],'source_head':source_head,
                     'publish_job':publish.get('conclusion'),'verified':False}

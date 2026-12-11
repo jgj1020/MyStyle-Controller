@@ -17,6 +17,13 @@ def failure_reason(run,now,stale_minutes):
     return None
 
 
+def triggered_run(payload):
+    run=payload.get('workflow_run',{})
+    if run.get('head_branch')!='controller' or run.get('head_repository',{}).get('full_name')!=ledger.REPOSITORY or run.get('event') not in {'schedule','workflow_dispatch'}:
+        raise ValueError('Unexpected watchdog trigger scope')
+    return run
+
+
 def main():
     ctl.assert_public()
     policy=ctl.live_policy()
@@ -24,6 +31,8 @@ def main():
     data=json.loads(ctl.gh('api',f'repos/{ledger.REPOSITORY}/actions/workflows/controller.yml/runs?branch=controller&per_page=10'))
     completed=[r for r in data.get('workflow_runs',[]) if r['status']=='completed']
     latest=completed[0] if completed else None
+    if os.environ.get('GITHUB_EVENT_NAME')=='workflow_run':
+        latest=triggered_run(json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text(encoding='utf-8')))
     now=datetime.now(timezone.utc)
     reason=failure_reason(latest,now,policy['stale_after_minutes'])
     if not reason:return 0

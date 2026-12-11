@@ -127,6 +127,10 @@ class ControllerRegressions(unittest.TestCase):
         self.assertIsNone(watchdog.failure_reason(run,now,25))
         self.assertIn('failed',watchdog.failure_reason({**run,'conclusion':'failure'},now,25))
         self.assertIn('stale',watchdog.failure_reason(run,now+timedelta(minutes=26),25))
+        event={'workflow_run':{**run,'head_branch':'controller','head_repository':{'full_name':ledger.REPOSITORY},'event':'schedule'}}
+        self.assertEqual(watchdog.triggered_run(event)['id'],10)
+        event['workflow_run']['head_branch']='other'
+        with self.assertRaises(ValueError):watchdog.triggered_run(event)
 
 
 if __name__=='__main__':unittest.main()
