@@ -13,29 +13,16 @@
     "watchdog_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/48724943258"
   },
   "last_alert_key": "48724897015:Controller run failed: 48724897015",
-  "last_event": "06f199e35932f999941162505a551e095893656fd00a98148a81e9e67e664aaa",
+  "last_event": "de16b258d7b6af0f8733aafea27c1357519fe5add6d313c7d1f72bc2d2603a09",
   "last_failure": "2026-12-11T06:00:33.367211+00:00",
-  "last_observation": "2026-12-11T09:55:27.582436+00:00",
+  "last_observation": "2026-12-11T10:01:06.582151+00:00",
   "last_result": {
-    "status": "scanned",
-    "mode": "full",
+    "status": "no-change",
+    "mode": "poll-only",
     "changed_refs": [],
-    "checked": [
-      "main",
-      "박경은",
-      "박윤우",
-      "백수민",
-      "변지현",
-      "신선혜",
-      "안지민",
-      "이가흔",
-      "장경준선배",
-      "조예지"
-    ],
+    "checked": [],
     "cached": [],
-    "slots": [
-      "2026-12-11T18"
-    ],
+    "slots": [],
     "report_changed": false,
     "result_digest": "ec14fab20210cbf129e07b7ca55ef4ce132de97af486e2a8f1bee45c65f7d97a",
     "remote_write": false
