@@ -35,6 +35,7 @@ class ControllerRegressions(unittest.TestCase):
         self.assertTrue(controller.can_publish(policy,True,True))
         for key in ('enabled','publish_enabled','owner_policy_confirmed'):
             self.assertFalse(controller.can_publish({**policy,key:False},True,True))
+            self.assertFalse(controller.can_publish({**policy,key:'false'},True,True))
         self.assertFalse(controller.can_publish(policy,False,True))
         self.assertFalse(controller.can_publish(policy,True,False))
 

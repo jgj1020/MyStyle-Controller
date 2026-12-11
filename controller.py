@@ -41,7 +41,7 @@ def live_policy():
 
 
 def can_publish(policy, secret_present, variable_enabled):
-    return bool(policy.get('enabled') and policy.get('publish_enabled') and policy.get('owner_policy_confirmed') and secret_present and variable_enabled)
+    return all(policy.get(k) is True for k in ('enabled','publish_enabled','owner_policy_confirmed')) and bool(secret_present and variable_enabled)
 
 
 def mode_allows_publication(mode):
@@ -115,7 +115,7 @@ def dispatch_and_observe(source_head,source=None,previous=None):
 def run(mode='auto'):
     assert_public()
     policy=live_policy()
-    if not policy.get('enabled'):
+    if policy.get('enabled') is not True:
         print(json.dumps({'status':'paused','remote_write':False}))
         return 0
     work=ROOT/'work'/('run-'+os.environ.get('GITHUB_RUN_ID',str(time.time_ns()))+'-'+os.environ.get('GITHUB_RUN_ATTEMPT','1'))
@@ -152,7 +152,7 @@ def run(mode='auto'):
             if result.returncode:raise RuntimeError('Trusted source regression verification failed')
             tests=c.load(source)['tests']
             if tests['count']<policy['minimum_source_tests']:raise RuntimeError('Existing regression suite missing')
-        if not live_policy().get('enabled'):return 0
+        if live_policy().get('enabled') is not True:return 0
         # Parser is installed before the first operations scan; teammate installs never run.
         result=ops.tick(source,config,force_full=mode=='full')
         checkpoint=json.loads((source/ops.CHECKPOINT).read_text(encoding='utf-8'))
