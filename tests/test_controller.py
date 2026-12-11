@@ -135,5 +135,24 @@ class ControllerRegressions(unittest.TestCase):
         event['workflow_run']['head_branch']='other'
         with self.assertRaises(ValueError):watchdog.triggered_run(event)
 
+    def test_pending_publication_resumes_without_redispatch_or_losing_approved_sha(self):
+        policy={**self.policy(),'enabled':True,'publish_enabled':True,'owner_policy_confirmed':True}
+        before='a'*40
+        run={'status':'in_progress','head_branch':controller.BRANCH,'event':'workflow_dispatch','head_sha':before}
+        calls=[]
+        def fake(*args,**kwargs):
+            calls.append(args)
+            if args[0]=='workflow':return 'https://github.com/parksunsu0113/MyStyle/actions/runs/123'
+            if args[-1].endswith('/jobs'):return json.dumps({'jobs':[{'name':'controller-publication / publish','conclusion':'success'}]})
+            return json.dumps(run)
+        env={**controller.os.environ,'MYSTYLE_DISPATCH_TOKEN':'fixture','MYSTYLE_PUBLISH_ENABLED':'true'}
+        with patch.object(controller,'live_policy',return_value=policy),patch.object(controller,'gh',side_effect=fake),patch.object(controller.time,'sleep'),patch.object(controller.os,'environ',env):
+            pending=controller.dispatch_and_observe(before)
+            self.assertEqual(pending['source_head'],before)
+            run.update(status='completed',conclusion='success',html_url='https://github.com/parksunsu0113/MyStyle/actions/runs/123')
+            resumed=controller.dispatch_and_observe('b'*40,previous=pending)
+        self.assertEqual(sum(args[0]=='workflow' for args in calls),1)
+        self.assertEqual(resumed['source_head'],before)
+
 
 if __name__=='__main__':unittest.main()

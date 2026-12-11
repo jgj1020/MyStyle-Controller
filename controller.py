@@ -83,14 +83,17 @@ def dispatch_and_observe(source_head,source=None,previous=None):
         return {'status':'blocked-owner-or-secret','verified':False}
     if previous and previous.get('status')=='workflow-still-running' and previous.get('run_id'):
         run_id=str(previous['run_id'])
+        source_head=previous.get('source_head',source_head)
+    elif previous and previous.get('status')=='dispatch-requested-run-id-unavailable' and previous.get('source_head')==source_head:
+        return previous # Never dispatch the same unknown request indefinitely.
     else:
         text=gh('workflow','run','control-center.yml','--repo',SOURCE,'--ref',BRANCH,'-f','controller_mode=true','-f','expected_sha='+source_head,'-f','publish_results=true',dispatch=True)
         match=re.search(r'actions/runs/(\d+)',text)
-        if not match:return {'status':'dispatch-requested-run-id-unavailable','verified':False}
+        if not match:return {'status':'dispatch-requested-run-id-unavailable','source_head':source_head,'verified':False}
         run_id=match[1]
     for _ in range(10):
         run=json.loads(gh('api',f'repos/{SOURCE}/actions/runs/{run_id}',dispatch=True))
-        if run.get('head_branch')!=BRANCH or run.get('event')!='workflow_dispatch':raise RuntimeError('Unexpected dispatched execution scope')
+        if run.get('head_branch')!=BRANCH or run.get('event')!='workflow_dispatch' or run.get('head_sha')!=source_head:raise RuntimeError('Unexpected dispatched execution scope/source')
         if run['status']=='completed':
             if run['conclusion']!='success':raise RuntimeError('Original workflow failed: '+str(run_id))
             jobs=json.loads(gh('api',f'repos/{SOURCE}/actions/runs/{run_id}/jobs',dispatch=True))['jobs']
@@ -109,7 +112,7 @@ def dispatch_and_observe(source_head,source=None,previous=None):
                 result.update(published_sha=after,changed_files=paths,verified=bool(paths),status='published-verified' if paths else 'publication-no-change')
             return result
         time.sleep(4)
-    return {'status':'workflow-still-running','run_id':int(run_id),'verified':False}
+    return {'status':'workflow-still-running','run_id':int(run_id),'source_head':source_head,'verified':False}
 
 
 def run(mode='auto'):
