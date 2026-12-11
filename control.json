@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "controller_repository": "jgj1020/MyStyle-Controller",
+  "source_repository": "parksunsu0113/MyStyle",
+  "source_branch": "장경준선배",
+  "ledger_branch": "history",
+  "enabled": true,
+  "publish_enabled": false,
+  "owner_policy_confirmed": false,
+  "trusted_scripts_tree": "06048f9e0d74a79701e751fd6fec229bbc55a57f",
+  "trusted_tests_tree": "386fc6d67eeedb9434c465f7599dadbb33bbce4c",
+  "trusted_workflows_tree": "892c1b53335d9d3698132133c961ab175d52835e",
+  "minimum_source_tests": 104,
+  "stale_after_minutes": 25
+}

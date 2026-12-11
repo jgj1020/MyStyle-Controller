@@ -1,0 +1,64 @@
+name: MyStyle Controller
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [auto, full, alert-probe]
+        default: auto
+permissions:
+  contents: read
+concurrency:
+  group: mystyle-controller-ledger
+  cancel-in-progress: false
+jobs:
+  controller:
+    if: github.repository == 'jgj1020/MyStyle-Controller' && github.event.repository.visibility == 'public' && vars.MYSTYLE_CONTROLLER_ENABLED != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6 node24
+        with:
+          ref: controller
+          persist-credentials: false
+      - name: Verify controller regression tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Select optional renewable App authentication without exposing credentials
+        id: auth
+        env:
+          GH_TOKEN: ${{ github.token }}
+          APP_ID: ${{ secrets.MYSTYLE_APP_ID }}
+          APP_KEY: ${{ secrets.MYSTYLE_APP_PRIVATE_KEY }}
+          PUBLISH_VARIABLE: ${{ vars.MYSTYLE_PUBLISH_ENABLED }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import controller
+          policy=controller.live_policy()
+          enabled=controller.can_publish(policy,bool(os.environ.get('APP_ID') and os.environ.get('APP_KEY')),os.environ.get('PUBLISH_VARIABLE')=='true')
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:f.write('app='+str(enabled).lower()+'\n')
+          PY
+      - name: Create an owner-installed repository-limited renewable token
+        id: app
+        if: steps.auth.outputs.app == 'true'
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3 node24
+        with:
+          app-id: ${{ secrets.MYSTYLE_APP_ID }}
+          private-key: ${{ secrets.MYSTYLE_APP_PRIVATE_KEY }}
+          owner: parksunsu0113
+          repositories: MyStyle
+          permission-actions: write
+      - name: Observe, persist history and request owner-approved publication
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MYSTYLE_DISPATCH_TOKEN: ${{ steps.app.outputs.token || secrets.MYSTYLE_DISPATCH_TOKEN }}
+          MYSTYLE_ALERT_WEBHOOK: ${{ secrets.MYSTYLE_ALERT_WEBHOOK }}
+          MYSTYLE_PUBLISH_ENABLED: ${{ vars.MYSTYLE_PUBLISH_ENABLED }}
+          CONTROLLER_MODE: ${{ inputs.mode || 'auto' }}
+          PYTHONIOENCODING: utf-8
+        run: python3 controller.py --mode "$CONTROLLER_MODE"
