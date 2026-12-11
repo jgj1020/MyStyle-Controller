@@ -7,9 +7,9 @@
   "enabled": true,
   "publish_enabled": false,
   "owner_policy_confirmed": false,
-  "trusted_scripts_tree": "06048f9e0d74a79701e751fd6fec229bbc55a57f",
-  "trusted_tests_tree": "386fc6d67eeedb9434c465f7599dadbb33bbce4c",
+  "trusted_scripts_tree": "b5a6015c25681f5b327f1f93d70bc39eeb972a2b",
+  "trusted_tests_tree": "aeccf498a95432bba49a2436c8907bd8d1964a7c",
   "trusted_workflows_tree": "73535a2fba3c072006248004acda7c7aa456e6a6",
-  "minimum_source_tests": 104,
+  "minimum_source_tests": 105,
   "stale_after_minutes": 25
 }
