@@ -2,23 +2,24 @@
 
 ```json
 {
-  "checkpoint_key": "c376dbc27773d41f778ec8569926790f41e642bcee81f18414a2c5ec6b9d0932",
+  "checkpoint_key": "afd4fc4442a9cf3bdc411333b0c9d2ec05c000d092fb803ecc9821e0f9e01b56",
   "failure": null,
   "health": "healthy",
   "health_scope": "worker execution; clock and publication verification are separate",
   "last_alert": {
     "at": "2026-12-12T12:30:54.046873+00:00",
-    "status": "watchdog-alert",
-    "reason": "Controller clock is stale beyond the configured threshold",
     "controller_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/48923679852",
+    "reason": "Controller clock is stale beyond the configured threshold",
+    "status": "watchdog-alert",
     "watchdog_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/48974453706"
   },
   "last_alert_key": "48923679852:Controller clock is stale beyond the configured threshold",
-  "last_event": "4a826f1d5a6cc300d236571ad7cc52344493edbcfb1440c3bed9022939faae4a",
+  "last_event": "b2443bda87c049e3b75424bc18cba3ca788bbecabb2727cbe266b47e340ea495",
   "last_failure": "2026-12-11T06:00:33.367211+00:00",
-  "last_observation": "2026-12-12T03:12:02.604630+00:00",
+  "last_observation": "2026-12-12T13:56:23.524542+00:00",
   "last_result": {
-    "cached": [],
+    "status": "scanned",
+    "mode": "full",
     "changed_refs": [
       "박경은"
     ],
@@ -34,14 +35,13 @@
       "장경준선배",
       "조예지"
     ],
-    "mode": "full",
-    "remote_write": false,
-    "report_changed": true,
-    "result_digest": "186fbceb96dbe27560ddd2ddff9f8a2fa3ccd4119c3c73af68f67bdfe6d0acad",
+    "cached": [],
     "slots": [
-      "2026-12-12T09"
+      "2026-12-12T18"
     ],
-    "status": "scanned"
+    "report_changed": true,
+    "result_digest": "fd4aca2c3f198a08d34356912286ba52613fc31cfeb83774f6f875b42ea65c29",
+    "remote_write": false
   },
   "mode": "read-only",
   "publication": {
