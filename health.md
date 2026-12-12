@@ -7,19 +7,18 @@
   "health": "healthy",
   "health_scope": "worker execution; clock and publication verification are separate",
   "last_alert": {
-    "at": "2026-12-11T23:41:45.400888+00:00",
-    "controller_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/48782974093",
-    "reason": "Controller clock is stale beyond the configured threshold",
+    "at": "2026-12-12T12:30:54.046873+00:00",
     "status": "watchdog-alert",
-    "watchdog_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/48899960394"
+    "reason": "Controller clock is stale beyond the configured threshold",
+    "controller_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/48923679852",
+    "watchdog_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/48974453706"
   },
-  "last_alert_key": "48782974093:Controller clock is stale beyond the configured threshold",
-  "last_event": "c7bb24a524b978f498fa308cb798dadf493881b8cd7688c17b7ced254ee3388a",
+  "last_alert_key": "48923679852:Controller clock is stale beyond the configured threshold",
+  "last_event": "4a826f1d5a6cc300d236571ad7cc52344493edbcfb1440c3bed9022939faae4a",
   "last_failure": "2026-12-11T06:00:33.367211+00:00",
   "last_observation": "2026-12-12T03:12:02.604630+00:00",
   "last_result": {
-    "status": "scanned",
-    "mode": "full",
+    "cached": [],
     "changed_refs": [
       "박경은"
     ],
@@ -35,13 +34,14 @@
       "장경준선배",
       "조예지"
     ],
-    "cached": [],
+    "mode": "full",
+    "remote_write": false,
+    "report_changed": true,
+    "result_digest": "186fbceb96dbe27560ddd2ddff9f8a2fa3ccd4119c3c73af68f67bdfe6d0acad",
     "slots": [
       "2026-12-12T09"
     ],
-    "report_changed": true,
-    "result_digest": "186fbceb96dbe27560ddd2ddff9f8a2fa3ccd4119c3c73af68f67bdfe6d0acad",
-    "remote_write": false
+    "status": "scanned"
   },
   "mode": "read-only",
   "publication": {
@@ -49,10 +49,10 @@
     "verified": false
   },
   "scheduled_clock_proof": {
-    "run_id": 48923664385,
-    "url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/48923664385",
     "event": "schedule",
-    "scheduled_verified": true
+    "run_id": 48923664385,
+    "scheduled_verified": true,
+    "url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/48923664385"
   },
   "scheduled_clock_verified": true
 }
