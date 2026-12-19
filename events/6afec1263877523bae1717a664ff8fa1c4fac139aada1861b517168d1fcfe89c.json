@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-19T14:32:13.021411+00:00",
+  "clock_provenance": {
+    "event": "schedule",
+    "run_id": 50499297746,
+    "scheduled_verified": true,
+    "url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/50499297746"
+  },
+  "clock_run_id": "50499297746",
+  "error_type": "PermissionError",
+  "previous_event": "ebc5dc1e33949f0b6fb8ae56bec1715837736fbc25666279a9a8a94a2246729a",
+  "reason": "Unreviewed trusted scripts tree; stopped before executing source code",
+  "run_url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/50499333649",
+  "status": "failed",
+  "trigger": "workflow_dispatch"
+}
