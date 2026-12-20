@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-20T16:12:22.675216+00:00",
+  "controller_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/50646079477",
+  "previous_event": "6fe911d43389d08457b904c0c770a5900823055f3a1417dd3e1f0c100833685c",
+  "reason": "Controller run failed: 50646079477",
+  "status": "watchdog-alert",
+  "watchdog_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/50648628656"
+}
