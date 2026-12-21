@@ -5,30 +5,30 @@
   "checkpoint_key": "afd4fc4442a9cf3bdc411333b0c9d2ec05c000d092fb803ecc9821e0f9e01b56",
   "failure": {
     "at": "2026-12-21T07:55:09.176415+00:00",
-    "run_url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/50755277337",
-    "trigger": "workflow_dispatch",
-    "clock_run_id": "50755230992",
     "clock_provenance": {
-      "run_id": 50755230992,
-      "url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/50755230992",
       "event": "schedule",
-      "scheduled_verified": true
+      "run_id": 50755230992,
+      "scheduled_verified": true,
+      "url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/50755230992"
     },
-    "status": "failed",
+    "clock_run_id": "50755230992",
     "error_type": "PermissionError",
-    "reason": "Unreviewed trusted scripts tree; stopped before executing source code"
+    "reason": "Unreviewed trusted scripts tree; stopped before executing source code",
+    "run_url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/50755277337",
+    "status": "failed",
+    "trigger": "workflow_dispatch"
   },
   "health": "failed",
   "health_scope": "worker execution; clock and publication verification are separate",
   "last_alert": {
-    "at": "2026-12-21T02:43:18.263059+00:00",
-    "controller_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/50708894114",
-    "reason": "Controller run failed: 50708894114",
+    "at": "2026-12-21T09:47:11.191862+00:00",
     "status": "watchdog-alert",
-    "watchdog_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/50716181761"
+    "reason": "Controller run failed: 50755277337",
+    "controller_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/50755277337",
+    "watchdog_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/50773313503"
   },
-  "last_alert_key": "50708894114:Controller run failed: 50708894114",
-  "last_event": "c8b0c3fd75af905d28107c0987d512f3c074de021e63493f39f26626f5dafdfc",
+  "last_alert_key": "50755277337:Controller run failed: 50755277337",
+  "last_event": "40bddafc74d4a7f083628516021d34c77990efb9ed82adaf7bd035ccb93617e3",
   "last_failure": "2026-12-21T07:55:09.176415+00:00",
   "last_observation": "2026-12-12T13:56:23.524542+00:00",
   "last_result": {
