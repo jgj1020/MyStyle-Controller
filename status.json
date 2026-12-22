@@ -1,17 +1,17 @@
 {
   "checkpoint_key": "afd4fc4442a9cf3bdc411333b0c9d2ec05c000d092fb803ecc9821e0f9e01b56",
   "failure": {
-    "at": "2026-12-22T11:57:56.719351+00:00",
+    "at": "2026-12-22T16:30:44.868773+00:00",
     "clock_provenance": {
       "event": "schedule",
-      "run_id": 51051366061,
+      "run_id": 51110176669,
       "scheduled_verified": true,
-      "url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/51051366061"
+      "url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/51110176669"
     },
-    "clock_run_id": "51051366061",
+    "clock_run_id": "51110176669",
     "error_type": "PermissionError",
     "reason": "Unreviewed trusted scripts tree; stopped before executing source code",
-    "run_url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/51051419927",
+    "run_url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/51110217261",
     "status": "failed",
     "trigger": "workflow_dispatch"
   },
@@ -25,8 +25,8 @@
     "watchdog_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/51017721830"
   },
   "last_alert_key": "50984282315:Controller run failed: 50984282315",
-  "last_event": "69e28d786aae0acfcfb5ce5dd4ba7e6488ea742fb264685d9cf462ddf0ec1b80",
-  "last_failure": "2026-12-22T11:57:56.719351+00:00",
+  "last_event": "10af5485da9967a7e82d5846bfdaaa84b356c9b7b3f101fbce242d1a8da51e0e",
+  "last_failure": "2026-12-22T16:30:44.868773+00:00",
   "last_observation": "2026-12-12T13:56:23.524542+00:00",
   "last_result": {
     "cached": [],
