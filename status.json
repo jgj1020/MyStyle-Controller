@@ -18,14 +18,14 @@
   "health": "failed",
   "health_scope": "worker execution; clock and publication verification are separate",
   "last_alert": {
-    "at": "2026-12-27T09:30:06.990024+00:00",
-    "controller_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/52080045900",
-    "reason": "Controller run failed: 52080045900",
+    "at": "2026-12-27T16:40:25.453735+00:00",
+    "controller_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/52133435217",
+    "reason": "Controller run failed: 52133435217",
     "status": "watchdog-alert",
-    "watchdog_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/52088327421"
+    "watchdog_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/52139171096"
   },
-  "last_alert_key": "52080045900:Controller run failed: 52080045900",
-  "last_event": "dbc65599c603c7adb1de369646912ff042405c81cca5a8e7ac5e9e3449d1f2bf",
+  "last_alert_key": "52133435217:Controller run failed: 52133435217",
+  "last_event": "e78e6a1992ef8fa94949b89d7f3672df13e431c0ba0bc4a3e87af48044bc26ec",
   "last_failure": "2026-12-27T15:54:26.998873+00:00",
   "last_observation": "2026-12-12T13:56:23.524542+00:00",
   "last_result": {
