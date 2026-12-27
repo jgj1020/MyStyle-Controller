@@ -4,32 +4,32 @@
 {
   "checkpoint_key": "afd4fc4442a9cf3bdc411333b0c9d2ec05c000d092fb803ecc9821e0f9e01b56",
   "failure": {
-    "at": "2026-12-27T01:55:26.002612+00:00",
+    "at": "2026-12-27T04:40:48.928794+00:00",
+    "run_url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/52058060688",
+    "trigger": "workflow_dispatch",
+    "clock_run_id": "52058040683",
     "clock_provenance": {
+      "run_id": 52058040683,
+      "url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/52058040683",
       "event": "schedule",
-      "run_id": 52040909758,
-      "scheduled_verified": true,
-      "url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/52040909758"
+      "scheduled_verified": true
     },
-    "clock_run_id": "52040909758",
-    "error_type": "PermissionError",
-    "reason": "Unreviewed trusted scripts tree; stopped before executing source code",
-    "run_url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/52040927764",
     "status": "failed",
-    "trigger": "workflow_dispatch"
+    "error_type": "PermissionError",
+    "reason": "Unreviewed trusted scripts tree; stopped before executing source code"
   },
   "health": "failed",
   "health_scope": "worker execution; clock and publication verification are separate",
   "last_alert": {
     "at": "2026-12-27T02:39:19.705008+00:00",
-    "status": "watchdog-alert",
-    "reason": "Controller run failed: 52040927764",
     "controller_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/52040927764",
+    "reason": "Controller run failed: 52040927764",
+    "status": "watchdog-alert",
     "watchdog_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/52045597493"
   },
   "last_alert_key": "52040927764:Controller run failed: 52040927764",
-  "last_event": "e0b6609a8378cc4601572b91edbe9d23ce8c38b8d634f173354220c5829f7841",
-  "last_failure": "2026-12-27T01:55:26.002612+00:00",
+  "last_event": "66466e062400b3fa7801a54934d930570770fe5bcc2d9dcb7fad2e42ff777bf9",
+  "last_failure": "2026-12-27T04:40:48.928794+00:00",
   "last_observation": "2026-12-12T13:56:23.524542+00:00",
   "last_result": {
     "cached": [],
