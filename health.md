@@ -4,13 +4,13 @@
 {
   "checkpoint_key": "afd4fc4442a9cf3bdc411333b0c9d2ec05c000d092fb803ecc9821e0f9e01b56",
   "failure": {
-    "at": "2026-12-29T04:09:11.416235+00:00",
-    "run_url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/52446445948",
+    "at": "2026-12-29T06:12:00.281147+00:00",
+    "run_url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/52462336326",
     "trigger": "workflow_dispatch",
-    "clock_run_id": "52446428164",
+    "clock_run_id": "52462317676",
     "clock_provenance": {
-      "run_id": 52446428164,
-      "url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/52446428164",
+      "run_id": 52462317676,
+      "url": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/52462317676",
       "event": "schedule",
       "scheduled_verified": true
     },
@@ -28,8 +28,8 @@
     "watchdog_run": "https://github.com/jgj1020/MyStyle-Controller/actions/runs/52437713665"
   },
   "last_alert_key": "52394011026:Controller run failed: 52394011026",
-  "last_event": "4bbae4a8c61abb9061bad1b12e02a22a16e8bb134c790999607a10e4c0cb703f",
-  "last_failure": "2026-12-29T04:09:11.416235+00:00",
+  "last_event": "03bea7f6f0d754826be939820c4e29bb376b3879b770b95d64a10121a4f5e8e7",
+  "last_failure": "2026-12-29T06:12:00.281147+00:00",
   "last_observation": "2026-12-12T13:56:23.524542+00:00",
   "last_result": {
     "cached": [],
